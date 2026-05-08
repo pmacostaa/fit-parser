@@ -1,4 +1,4 @@
 fastapi==0.104.1
 uvicorn==0.24.0
-fitdecode==0.3.3
+fitdecode==0.7.0
 python-multipart==0.0.6
