@@ -22,7 +22,7 @@ def parse_fit_file(file_bytes: bytes, file_name: str) -> dict:
 
     for frame in fit_file:
         if not hasattr(frame, "name") or not hasattr(frame, "fields"):
-    continue
+            continue
 
         data = field_dict(frame)
 
